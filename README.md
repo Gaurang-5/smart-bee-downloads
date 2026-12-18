@@ -1,9 +1,13 @@
 # Smart Bee for Windows
 
-[**Download Smart Bee for Windows x64**](https://github.com/Gaurang-5/smart-bee-downloads/releases/latest/download/Smart-Bee-Setup.exe)
+[**Download Smart Bee for Windows x64 (ZIP)**](https://github.com/Gaurang-5/smart-bee-downloads/releases/latest/download/Smart-Bee-Windows-x64.zip)
 
-Open Smart-Bee-Setup.exe to install for your Windows account. This test build is unsigned and may trigger Windows security warnings. Use your Smart Bee user ID and password. Each ID can be active on one device at a time. To switch devices, sign out in Settings.
+Right-click the ZIP and choose **Extract All**. Open the extracted Smart Bee folder and double-click **Smart Bee.exe**. Keep the files together.
+
+This build is unsigned. Windows may show a warning or block the app.
+
+Use your Smart Bee user ID and password. Each ID can be active on one device at a time. To switch devices, sign out in Settings.
 
 Screen sends the current view for AI processing. If you pin screenshots, Screen sends those views instead.
 
-[Release notes and checksum](https://github.com/Gaurang-5/smart-bee-downloads/releases/latest)
+[ZIP checksum](https://github.com/Gaurang-5/smart-bee-downloads/releases/latest/download/Smart-Bee-Windows-x64.zip.sha256) · [Release notes](https://github.com/Gaurang-5/smart-bee-downloads/releases/latest)
